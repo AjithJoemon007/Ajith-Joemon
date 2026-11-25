@@ -10,7 +10,7 @@ I'm a Computer Science student interested in **Data Analytics, Software Developm
 * **Database:** MySQL
 * **Web Technologies:** HTML, CSS, JavaScript, React
 * **Data & Analytics:** Python, SQL, Data Analysis
-* **Tools:** Git, GitHub, VS Code
+* **Tools:** Git, GitHub, VS Cod
   
 I'm learning not just to understand concepts, but to apply them through projects, experiments and practical problem-solving.
 Every new concept, project and challenge is another step towards becoming a better technology professional. 💻📊
